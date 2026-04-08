@@ -1,0 +1,15 @@
+name: "EcommerceSupportEnv"
+version: "2.0.0"
+description: "An advanced, real-world customer support agent environment requiring DB lookups, policy enforcement, and multi-step reasoning."
+interface: "python"
+tasks:
+  - id: "task_1"
+    description: "Easy: Identify the user's order and process a full refund."
+  - id: "task_2"
+    description: "Medium: Look up policy in KB and deny a refund for an order that is past the 30-day policy limit."
+  - id: "task_3"
+    description: "Hard: Triage multiple tickets, applying complex date policies and managing escalations."
+models:
+  observation: "models.Observation"
+  action: "models.Action"
+  reward: "models.Reward"
